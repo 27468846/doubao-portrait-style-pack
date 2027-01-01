@@ -1,0 +1,22 @@
+name: selftest
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 规格自检（锚点 / 负向词 / 同 seed 逐字一致）
+        run: python3 scripts/selftest.py
+      - name: 编译冒烟
+        run: python3 scripts/compile_prompt.py dorm_mirror --seed 3
+      - name: 部署脚本语法检查
+        run: bash -n scripts/install.sh && bash -n scripts/verify.sh && bash -n scripts/fetch_refs.sh
