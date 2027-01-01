@@ -1,0 +1,6 @@
+build/
+refs/images/
+__pycache__/
+*.pyc
+*.bak.*
+*.tmp

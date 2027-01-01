@@ -1,0 +1,8 @@
+# 已通过验收的基准图清单。格式：# 注释 / 名称<TAB>URL<TAB>说明
+# 用法：bash scripts/fetch_refs.sh   下载到 refs/images/
+# 换账号后把这几张存进手机相册，按"参考图 + 编译器输出的正向词"生成，一致性高于纯文字。
+dorm_mirror_closeup	https://aka.doubaocdn.com/s/vlX94ONVFJ	近景柔焦对镜自拍基准（认可版）
+softgirl_bedroom	https://aka.doubaocdn.com/s/rjkNug9wjI	软妹洋装卧室基准
+shenzhen_school_fixed	https://aka.doubaocdn.com/s/PmDYSSEP1p	深圳校服配色修正版
+shenzhen_school_closeup	https://aka.doubaocdn.com/s/taZzhRbauI	深圳校服近景对镜自拍认可版（当前校服基准）
+full_body_stand	https://aka.doubaocdn.com/s/7FGoRYH5Tf	全身站姿基准（谨慎参考，易出现光比脱节）
