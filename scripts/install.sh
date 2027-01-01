@@ -87,6 +87,9 @@ if [[ $UNINSTALL -eq 1 ]]; then
   echo; echo "已卸载标记块。"; exit 0
 fi
 
+# 让 verify.sh 也检查显式指定的目标
+export PACK_AGENTS_TARGET="${PACK_AGENTS_TARGET:-${TARGETS[0]}}"
+
 echo
 echo "== 手机端/无法写文件时的人工入口 =="
 echo "偏好块已生成：$BUILD/preference_block.txt"
