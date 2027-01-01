@@ -20,7 +20,7 @@ bash scripts/install.sh          # 注入 AGENTS.md + 生成偏好块 + 跑自�
 
 | 层 | 文件 | 作用 |
 | --- | --- | --- |
-| 规格 | `style/spec.json` | 长相锚点、四线穿搭、光线画质、34 条负向词、自检清单、硬性禁止 |
+| 规格 | `style/spec.json` | 长相锚点、四线穿搭、光线画质、35 条负向词、自检清单、硬性禁止 |
 | 配方 | `style/presets.json` | 8 个已验收预设，含各自易错点 |
 | 编译 | `scripts/compile_prompt.py` | 同 preset + 同 seed ⇒ 输出逐字相同，跨账号可复现 |
 | 部署 | `scripts/install.sh` / `inject.py` | 幂等写入 AGENTS.md，标记块外不动，自动备份 |
